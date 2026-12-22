@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Quiz Game</h1>
+
+    <div id="start-screen">
+      <p>Answer 5 questions. You have 15 seconds for each one.</p>
+      <p>Best score: <span id="best-score">0</span></p>
+      <button id="start-button" class="main-button">Start</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <div class="top-row">
+        <p id="progress"></p>
+        <p class="timer">⏱ <span id="time"></span>s</p>
+      </div>
+      <div class="bar">
+        <div id="bar-fill"></div>
+      </div>
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+      <p id="feedback"></p>
+      <button id="next-button" class="main-button hidden">Next</button>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <div class="trophy">🏆</div>
+      <h2>Finished!</h2>
+      <p id="result"></p>
+      <button id="restart-button" class="main-button">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
