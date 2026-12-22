@@ -8,7 +8,7 @@ It is a beginner project to practice JavaScript.
 
 ## Screenshot
 
-![alt text](image.png)
+![screenshoot](image.png)
 
 ## Features
 
