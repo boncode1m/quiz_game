@@ -1,3 +1,6 @@
+# Link
+https://quizgame-omega-two.vercel.app/
+
 # 🧠 Quiz Game
 
 A simple quiz game made with HTML, CSS and JavaScript.  
